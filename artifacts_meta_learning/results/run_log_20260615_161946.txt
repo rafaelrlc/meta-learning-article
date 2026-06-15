@@ -1,0 +1,19 @@
+══════════════════════════════════════════════════════════════
+  FASE 2 — EXTRAÇÃO DE META-FEATURES
+  Início : 2026-06-15 16:19:23
+  Grupos : ['general', 'statistical', 'info-theory', 'landmarking', 'complexity', 'model-based', 'concept', 'clustering', 'itemset', 'relative']
+  Resumos: mean · sd · min · max · median · quantiles · kurtosis · iq_range · histogram
+  Datasets: 500
+══════════════════════════════════════════════════════════════
+  [CACHE] meta_X carregado de: /Users/rafaelribeiro/GitProjects/meta-learning-article/artifacts_meta_learning/meta/05_meta_features_matrix_extracted_with_pymfe.pkl
+  Shape : (500, 1519)  (1519 meta-features × 500 datasets)
+  Duração total: 0.0s
+══════════════════════════════════════════════════════════════
+
+══════════════════════════════════════════════════════════════
+  FASE 3 — AVALIAÇÃO COMPARATIVA COM GA  (OUTER CV)
+  Início : 2026-06-15 16:19:46
+  Folds  : 8   |   meta_X shape: (500, 1519)
+══════════════════════════════════════════════════════════════
+  [CACHE] Resultados carregados de: /Users/rafaelribeiro/GitProjects/meta-learning-article/artifacts_meta_learning/results/06_outer_cv_ga_feature_selection_evaluation_results.pkl
+  8 folds encontrados no cache.
